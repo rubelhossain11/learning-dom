@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <main class="mx-auto">
+      <!-- add money section -->
+
+      <div id="add-section" class="hidden hero bg-base-200 min-h-screen">
+        <div class="hero-content flex-col lg:flex-row-reverse">
+          <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+            <div class="card-body">
+              <div class="bg-amber-500 rounded-md p-2 m-2 text-2xl">
+                <!-- <h1>
+                  Current balance<br />$<span id="current-balance">10000</span>
+                </h1> -->
+              </div>
+              <fieldset class="fieldset">
+                <label class="label">Add Money</label>
+                <input
+                  id="input-amount"
+                  type="number"
+                  class="input"
+                  placeholder="Amount"
+                />
+                <label class="label">Password</label>
+                <input
+                  id="add-input-pass"
+                  type="password"
+                  class="input"
+                  placeholder="Password"
+                />
+
+                <button id="add-money-btn" class="btn btn-neutral mt-4">
+                  Add Money
+                </button>
+              </fieldset>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- cashout section -->
+      <div id="cashout-section" class="hero bg-base-200 min-h-screen">
+        <div class="hero-content flex-col lg:flex-row-reverse">
+          <div class="text-center lg:text-left"></div>
+          <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+            <div class="card-body">
+              <div class="bg-amber-500 rounded-md p-2 m-2 text-2xl">
+                <h1>
+                  Current balance<br />$<span id="current-balance">10000</span>
+                </h1>
+              </div>
+              <!-- Toggle start -->
+
+              <div class="flex justify-center gap-4 py-6">
+                <!-- add money btn -->
+                <div>
+                  <button id="show-add-money" class="btn btn-primary">
+                    Add Money
+                  </button>
+                </div>
+                <!-- cashout btn -->
+                <div>
+                  <button id="show-cashout-money" class="btn btn-secondary">
+                    Cash Out
+                  </button>
+                </div>
+                <!-- transection btn -->
+                <div>
+                  <button
+                    id="show-transection-history"
+                    class="btn btn-secondary"
+                  >
+                    Transection
+                  </button>
+                </div>
+              </div>
+
+              <!-- toggle end -->
+              <fieldset class="fieldset">
+                <label class="label">Cash Out</label>
+                <input
+                  id="input-cashout-amount"
+                  type="number"
+                  class="input"
+                  placeholder="Amount"
+                />
+                <label class="label">Password</label>
+                <input
+                  id="cashout-input-pass"
+                  type="password"
+                  class="input"
+                  placeholder="Password"
+                />
+
+                <button id="cashout-money-btn" class="btn btn-neutral mt-4">
+                  Cash Out
+                </button>
+              </fieldset>
+              <!-- transection start -->
+              <div id="transection-section">
+                <h1 class="text-xl">Transection History</h1>
+              </div>
+              <!-- transection end -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- script  -->
+    <script src="utilities.js"></script>
+    <script src="js/toggle.js"></script>
+    <script src="js/cashout.js"></script>
+    <script src="js/addmoney.js"></script>
+  </body>
+</html>
